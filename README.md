@@ -1,5 +1,10 @@
 # ESTLC-shop
 
+> **Projet en pause**, pas en ligne.
+
+> Projet réalisé avec l’aide d’une IA.
+
+
 Petite place de marché entre étudiants : on publie un article, l'acheteur contacte le vendeur sur WhatsApp.
 Projet personnel, sans lien officiel avec l'ESTLC.
 
